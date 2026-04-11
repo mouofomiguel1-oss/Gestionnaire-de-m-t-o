@@ -1,0 +1,145 @@
+body{
+    height: 100vh;
+    width: auto;
+    margin: 2px;
+    font-size: 10px;
+    font-family: Montserrat;
+}
+section
+{
+    height: 100vh;
+    width: auto;
+    background-image: url(/image/pexels-atharv-patel-2159802410-36453076.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: 15px -1250px;
+}
+.box
+{
+    height: 700px;
+    width: 750px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    background-color: #333333e9;
+}
+.entete
+{
+    display: flex;
+    align-items: center;
+    height: 100px;
+    justify-content: center;
+    flex-direction: column;
+    width: 90%;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    color: #D97706;
+    font-size: 3em;
+    font: bolder;
+}
+.jr 
+{
+     color: #D97706;
+     font-size: 2em;
+}
+.vil
+{
+     color: #D97706;
+     font-size: 2.5em;
+}
+.deg
+{
+    color: #f1f1f1;
+    font-size: 2em;
+}
+.desc
+{
+     color: #f1f1f1;
+     font-size: 2em;
+}
+
+ .info
+{
+    text-align: center;
+     color: #f1f1f1;
+     font-size: 1.8em;
+}
+.but
+{
+    display: flex;
+    height: 100px;
+    width: 90%;
+   align-items: center;
+   justify-content: space-around;
+}
+input
+{
+    margin-top: 15px;
+    width: 57%;
+    font-size: 1.8em;
+    border-radius: 15px;
+    height: 29px;
+    color: #f1f1f1;
+    background-color: #33333352;
+    font: bolder;
+}
+button
+{
+    margin-top: 15px;
+    width: 20%;
+    height: 35px;
+    background-color:  #D97706;
+    color: #f1f1f1;
+    border-radius: 20px;
+    font-size: 1.8em;
+}
+.corps 
+{
+    height: 150px;
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #333;
+    padding-left: 10%;
+    border-radius: 20px;
+    padding-right: 30px;
+}
+.ecri{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin-right: 150px;
+}
+.image
+{
+    height: 20px;
+    width: 20px;
+    margin-right: 50px;
+}
+.bas
+{
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.jour
+{
+    height: 130px;
+    width: 120px;
+    border-radius: 20px;
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
